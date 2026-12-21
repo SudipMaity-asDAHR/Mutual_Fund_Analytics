@@ -1,0 +1,21 @@
+
+DATA QUALITY SUMMARY - MUTUAL FUND ANALYTICS
+
+Objective:
+Validate AMFI scheme codes against NAV History.
+
+AMFI Validation:
+Expected codes: 6
+Found codes: 6
+Matched codes: 6
+Missing codes: 0
+Validation rate: 100%
+
+NAV Records:
+Total records: 20625
+Missing NAV values: 0
+
+Conclusion:
+All six expected AMFI scheme codes were found
+in NAV History. The scheme-code integrity check
+passed successfully.
