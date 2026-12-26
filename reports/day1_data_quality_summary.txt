@@ -1,0 +1,80 @@
+
+MUTUAL FUND ANALYTICS PROJECT
+DAY 1 - DATA QUALITY SUMMARY
+========================================
+
+1. PROJECT DATA OVERVIEW
+----------------------------------------
+Total original CSV datasets: 10
+Total rows across original datasets: 87,733
+Total schemes in fund master: 40
+Total fund houses: 10
+
+2. FUND MASTER EXPLORATION
+----------------------------------------
+Fund categories: Equity, Debt
+Total sub-categories: 12
+Risk classifications: 5
+
+Equity schemes: 34
+Debt schemes: 6
+
+3. DATA QUALITY CHECKS
+----------------------------------------
+Missing values:
+9 datasets have no missing values.
+Monthly SIP inflows contains 12 missing values
+in yoy_growth_pct for January-December 2022.
+
+Duplicate rows:
+No duplicate rows found in the 10 original datasets.
+
+Date validation:
+All date columns were successfully parsed.
+No invalid dates were found.
+
+Portfolio holdings:
+Portfolio weights are approximately 100%
+for all 34 schemes checked.
+
+4. AMFI CODE VALIDATION
+----------------------------------------
+Unique codes in fund master: 40
+Unique codes in NAV history: 40
+Matched codes: 40
+Missing codes: 0
+
+Result: All 40 fund master codes exist
+in the NAV history dataset.
+
+5. EXTERNAL API DATA QUALITY OBSERVATION
+----------------------------------------
+MFAPI metadata does not agree with some
+scheme names in the supplied fund master.
+
+Example:
+Code 125497 is labelled HDFC Top 100 Direct
+in the supplied fund master, whereas MFAPI
+identifies it as SBI Small Cap Direct Growth.
+
+Several other supplied code-to-scheme mappings
+also showed discrepancies during API checks.
+
+These discrepancies must be investigated.
+Original source files should not be silently
+overwritten or relabelled.
+
+6. OVERALL CONCLUSION
+----------------------------------------
+The original datasets passed the duplicate-row
+check and the date validation check.
+
+All 40 AMFI codes matched between the fund
+master and NAV history.
+
+However, the external API mapping discrepancies
+require further investigation before the data
+can be treated as fully verified.
+
+========================================
+END OF DAY 1 DATA QUALITY SUMMARY
